@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<!--
+  LESSON 12: Chess - built from lesson-template.html (Episode 1, Drawing).
+  Every fact comes from content/CONTENT_INVENTORY.md. Nothing added,
+  nothing invented. No em dashes in any user-visible text. Nothing is sold.
+  The rook reaches fourteen squares from its corner: seven on its rank
+  and seven on its file. The board is drawn with rank 1 at the bottom,
+  the way the script walks it, and the pawn sits on the rook's file.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 12: Chess - You Already Can</title>
+<meta name="description" content="You already can play chess a little. The rook moves in straight lines.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+
+<header class="site-header">
+  <p class="crumb"><a href="index.html">&larr; All 30 lessons</a></p>
+  <div class="series-name">You Already Can</div>
+</header>
+
+<main>
+
+<!-- SLOT 1: Lesson head -->
+<header class="lesson-head">
+  <span class="episode-tag">Episode 12</span>
+  <h1>You Already Can Play Chess a Little, You Just Don't Know It Yet</h1>
+  <p class="air-date">Sat Jan 2, 2027, 11:00 AM ET</p>
+  <p class="coming-soon">Video link coming soon</p>
+</header>
+
+<!-- SLOT 2: The building block -->
+<section>
+  <h2>The building block</h2>
+  <p class="block-quote">"The rook moves in straight lines. A rook moves in a straight line, as far as it wants, across or up and down."</p>
+  <ul class="key-facts">
+    <li>The board: eight squares across, eight squares down. The rook looks like a little castle tower.</li>
+    <li>The rank: the rook slides straight across the bottom row, from one corner to the other. It does not zigzag. It does not jump. It goes straight, square by square, and it can stop on any square it passes. That row is called a rank. A rook owns its whole rank.</li>
+    <li>The file: from the same corner, it slides straight up the side of the board, square by square, all the way to the top. That column is called a file. A rook owns its whole file too. So one piece, two straight lines, and already it reaches fourteen squares. That is more than any piece on the board except the queen. And the queen just copies the rook and adds diagonals.</li>
+    <li>Capture: a pawn sits in the middle of the board, on the rook's file. The rook slides straight up and takes it. Same move, nothing new to learn.</li>
+    <li>Check: the rook slides across its row and stares straight down the row at the enemy king. That is check. The king has to move, block the line, or take the rook, because a rook in a straight line cannot be ignored.</li>
+  </ul>
+</section>
+
+<!-- SLOT 3: The interactive visual -->
+<section>
+  <h2>Move the rook</h2>
+  <p>Tap any square on the rook's row or column and the rook slides straight there. It does not zigzag. It does not jump. Or press "Run the whole demo" and watch the rank, the file, the capture, and the check, one after another.</p>
+
+  <div class="demo" data-chess>
+    <h3>The rook's board</h3>
+    <div class="chess-board" data-chess-board>
+      <button type="button" class="chess-square sq-light" data-chess-square="a8" aria-label="a8"></button>
+      <button type="button" class="chess-square sq-dark" data-chess-square="b8" aria-label="b8"></button>
+      <button type="button" class="chess-square sq-light" data-chess-square="c8" aria-label="c8"></button>
+      <button type="button" class="chess-square sq-dark" data-chess-square="d8" aria-label="d8"></button>
+      <button type="button" class="chess-square sq-light" data-chess-square="e8" aria-label="e8"></button>
+      <button type="button" class="chess-square sq-dark" data-chess-square="f8" aria-label="f8"></button>
+      <button type="button" class="chess-square sq-light" data-chess-square="g8" aria-label="g8"></button>
+      <button type="button" class="chess-square sq-dark" data-chess-square="h8" aria-label="h8"></button>
+      <button type="button" class="chess-square sq-dark" data-chess-square="a7" aria-label="a7"></button>
+      <button type="button" class="chess-square sq-light" data-chess-square="b7" aria-label="b7"></button>
+      <button type="button" class="chess-square sq-dark" data-chess-square="c7" aria-label="c7"></button>
+      <button type="button" class="chess-square sq-light" data-chess-square="d7" aria-label="d7"></button>
+      <button type="button" class="chess-square sq-dark" data-chess-square="e7" aria-label="e7"></button>
+      <button type="button" class="chess-square sq-light" data-chess-square="f7" aria-label="f7"></button>
+      <button type="button" class="chess-square sq-dark" data-chess-square="g7" aria-label="g7"></button>
+      <button type="button" class="chess-square sq-light" data-chess-square="h7" aria-label="h7"></button>
+      <button type="button" class="chess-square sq-light" data-chess-square="a6" aria-label="a6"></button>
+      <button type="button" class="chess-square sq-dark" data-chess-square="b6" aria-label="b6"></button>
+      <button type="button" class="chess-square sq-light" data-chess-square="c6" aria-label="c6"></button>
+      <button type="button" class="chess-square sq-dark" data-chess-square="d6" aria-label="d6"></button>
+      <button type="button" class="chess-square sq-light" data-chess-square="e6" aria-label="e6"></button>
+      <button type="button" class="chess-square sq-dark" data-chess-square="f6" aria-label="f6"></button>
+      <button type="button" class="chess-square sq-light" data-chess-square="g6" aria-label="g6"></button>
+      <button type="button" class="chess-square sq-dark" data-chess-square="h6" aria-label="h6"></button>
+      <button type="button" class="chess-square sq-dark" data-chess-square="a5" aria-label="a5"></button>
+      <button type="button" class="chess-square sq-light" data-chess-square="b5" aria-label="b5"></button>
+      <button type="button" class="chess-square sq-dark" data-chess-square="c5" aria-label="c5"></button>
+      <button type="button" class="chess-square sq-light" data-chess-square="d5" aria-label="d5"></button>
+      <button type="button" class="chess-square sq-dark" data-chess-square="e5" aria-label="e5"></button>
+      <button type="button" class="chess-square sq-light" data-chess-square="f5" aria-label="f5"></button>
+      <button type="button" class="chess-square sq-dark" data-chess-square="g5" aria-label="g5"></button>
+      <button type="button" class="chess-square sq-light" data-chess-square="h5" aria-label="h5"></button>
+      <button type="button" class="chess-square sq-light" data-chess-square="a4" aria-label="a4"></button>
+      <button type="button" class="chess-square sq-dark" data-chess-square="b4" aria-label="b4"></button>
+      <button type="button" class="chess-square sq-light" data-chess-square="c4" aria-label="c4"></button>
+      <button type="button" class="chess-square sq-dark" data-chess-square="d4" aria-label="d4"></button>
+      <button type="button" class="chess-square sq-light" data-chess-square="e4" aria-label="e4"></button>
+      <button type="button" class="chess-square sq-dark" data-chess-square="f4" aria-label="f4"></button>
+      <button type="button" class="chess-square sq-light" data-chess-square="g4" aria-label="g4"></button>
+      <button type="button" class="chess-square sq-dark" data-chess-square="h4" aria-label="h4"></button>
+      <button type="button" class="chess-square sq-dark" data-chess-square="a3" aria-label="a3"></button>
+      <button type="button" class="chess-square sq-light" data-chess-square="b3" aria-label="b3"></button>
+      <button type="button" class="chess-square sq-dark" data-chess-square="c3" aria-label="c3"></button>
+      <button type="button" class="chess-square sq-light" data-chess-square="d3" aria-label="d3"></button>
+      <button type="button" class="chess-square sq-dark" data-chess-square="e3" aria-label="e3"></button>
+      <button type="button" class="chess-square sq-light" data-chess-square="f3" aria-label="f3"></button>
+      <button type="button" class="chess-square sq-dark" data-chess-square="g3" aria-label="g3"></button>
+      <button type="button" class="chess-square sq-light" data-chess-square="h3" aria-label="h3"></button>
+      <button type="button" class="chess-square sq-light" data-chess-square="a2" aria-label="a2"></button>
+      <button type="button" class="chess-square sq-dark" data-chess-square="b2" aria-label="b2"></button>
+      <button type="button" class="chess-square sq-light" data-chess-square="c2" aria-label="c2"></button>
+      <button type="button" class="chess-square sq-dark" data-chess-square="d2" aria-label="d2"></button>
+      <button type="button" class="chess-square sq-light" data-chess-square="e2" aria-label="e2"></button>
+      <button type="button" class="chess-square sq-dark" data-chess-square="f2" aria-label="f2"></button>
+      <button type="button" class="chess-square sq-light" data-chess-square="g2" aria-label="g2"></button>
+      <button type="button" class="chess-square sq-dark" data-chess-square="h2" aria-label="h2"></button>
+      <button type="button" class="chess-square sq-dark" data-chess-square="a1" aria-label="a1">&#9820;</button>
+      <button type="button" class="chess-square sq-light" data-chess-square="b1" aria-label="b1"></button>
+      <button type="button" class="chess-square sq-dark" data-chess-square="c1" aria-label="c1"></button>
+      <button type="button" class="chess-square sq-light" data-chess-square="d1" aria-label="d1"></button>
+      <button type="button" class="chess-square sq-dark" data-chess-square="e1" aria-label="e1"></button>
+      <button type="button" class="chess-square sq-light" data-chess-square="f1" aria-label="f1"></button>
+      <button type="button" class="chess-square sq-dark" data-chess-square="g1" aria-label="g1"></button>
+      <button type="button" class="chess-square sq-light" data-chess-square="h1" aria-label="h1"></button>
+    </div>
+    <p class="chess-count" data-chess-count>Squares reached from the corner: 0 of 14</p>
+    <p class="chess-message" data-chess-message>The rook starts in the corner. Slide it across the bottom row, or straight up the side.</p>
+    <div class="demo-controls">
+      <button type="button" class="btn" data-chess-demo>Run the whole demo</button>
+      <button type="button" class="btn btn-secondary" data-chess-reset>Start over</button>
+    </div>
+  </div>
+
+  <p>One piece, two straight lines, and already it reaches fourteen squares.</p>
+</section>
+
+<!-- SLOT 4: The yet line -->
+<section>
+  <h2>One word changes it</h2>
+  <p class="yet-line">"Not I can't play chess. I can't play chess yet."</p>
+  <p>Carol Dweck wrote a book called <em>Mindset</em>. In it she says the difference between people who learn and people who stop is one word. Yet. The moment you say yet, your brain stops defending the story that you are not a chess person, and starts looking for the next small step. You did not need to know the whole game to move one piece. You needed one straight line and permission to slide it. That is what yet does. It turns a wall into a door.</p>
+</section>
+
+<!-- SLOT 5: The 60-second challenge -->
+<section>
+  <h2>Try it now: 60 seconds</h2>
+  <div class="challenge-box" data-timer data-timer-done="Time is up. One piece, two straight lines, and already it reaches fourteen squares.">
+    <p>Grab a chessboard if you have one, or draw one on paper, or just use your finger on the screen. Move a rook in straight lines only, for sixty seconds. Slide it across a rank. Slide it up a file. Take any piece on the other side that sits in its way.</p>
+    <p class="timer-display" data-timer-display>1:00</p>
+    <p class="timer-message" data-timer-message></p>
+    <div class="timer-controls">
+      <button type="button" class="btn" data-timer-start>Start the 60-second challenge</button>
+    </div>
+  </div>
+</section>
+
+<!-- SLOT 6: Bible grounding -->
+<section>
+  <h2>Grounded</h2>
+  <p>"The book of James says God gives wisdom generously to anyone who asks for it. One straight line is a fine place to start asking."</p>
+</section>
+
+<!-- SLOT 7: Identity close -->
+<section>
+  <p class="feature-line">"You already can play chess a little. You just did not know it yet."</p>
+  <p>Next lesson: Swimming. Floating. Lie back, and the water holds you up.</p>
+</section>
+
+<!-- SLOT 8: Lesson navigation -->
+<nav class="lesson-nav" aria-label="Lesson navigation">
+  <a class="nav-prev" href="yacs11-coding.html">&larr; Previous lesson: Coding</a>
+  <a class="nav-next" href="yacs13-swimming.html">Next lesson: Swimming &rarr;</a>
+</nav>
+
+</main>
+
+<footer class="site-footer">
+  <p>Free. Nothing is sold here, and there is nothing to buy. The lessons come from the You Already Can video series on YouTube: <a href="https://www.youtube.com/@NJShell2">@NJShell2</a>. <a href="index.html">Back to all 30 lessons</a>.</p>
+</footer>
+
+</div>
+<script src="site.js"></script>
+</body>
+</html>
