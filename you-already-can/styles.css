@@ -1,0 +1,841 @@
+/* You Already Can - shared design system
+   Plain static CSS. No external fonts, no CDNs, no build step.
+   Accent: sunrise orange. Warm cream background, dark ink text.
+   Used by index.html and every lesson page. */
+
+:root {
+  --sunrise: #e85d04;
+  --sunrise-dark: #b44800;
+  --sunrise-soft: #fdebd8;
+  --sunrise-pale: #fff3e6;
+  --cream: #fff9f2;
+  --paper: #ffffff;
+  --ink: #2a2118;
+  --muted: #6e5d4e;
+  --line: #ead9c6;
+  --green: #2e7d32;
+  --radius: 12px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+
+.wrap {
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 0 1.25rem 3rem;
+}
+
+a { color: var(--sunrise-dark); }
+a:hover { color: var(--sunrise); }
+
+h1, h2, h3 { line-height: 1.25; }
+h1 { font-size: 2rem; margin: 0.5rem 0 0.5rem; }
+h2 { font-size: 1.4rem; margin-top: 2.25rem; }
+h3 { font-size: 1.15rem; margin-top: 1.5rem; }
+
+/* Header and navigation */
+
+.site-header {
+  border-bottom: 3px solid var(--sunrise);
+  padding: 1rem 0 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.site-header .series-name {
+  font-weight: 800;
+  font-size: 1.05rem;
+  letter-spacing: 0.02em;
+  color: var(--sunrise-dark);
+  text-transform: uppercase;
+}
+
+.site-header .series-name a { color: var(--sunrise-dark); text-decoration: none; }
+
+.crumb { font-size: 0.95rem; margin-bottom: 0.25rem; }
+.crumb a { color: var(--muted); }
+
+/* Featured lines: the series close and the yet line */
+
+.feature-line {
+  background: var(--sunrise-soft);
+  border-left: 4px solid var(--sunrise);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  padding: 1rem 1.25rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin: 1.5rem 0;
+}
+
+.feature-line .attribution {
+  display: block;
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.yet-line {
+  background: var(--sunrise-soft);
+  border-left: 4px solid var(--sunrise);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  padding: 1rem 1.25rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 1rem 0;
+}
+
+/* Hub lesson list */
+
+.lesson-list {
+  list-style: none;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0.9rem;
+}
+
+@media (min-width: 40rem) {
+  .lesson-list { grid-template-columns: 1fr 1fr; }
+  .lesson-list .lesson-card { margin-bottom: 0; }
+}
+
+.lesson-card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1rem 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.lesson-card .lesson-num {
+  display: inline-block;
+  background: var(--sunrise);
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.85rem;
+  border-radius: 999px;
+  padding: 0.1rem 0.6rem;
+  width: max-content;
+}
+
+.lesson-card h3 { margin: 0.25rem 0 0; font-size: 1.15rem; }
+.lesson-card h3 a { color: var(--ink); text-decoration: none; }
+.lesson-card h3 a:hover { color: var(--sunrise-dark); text-decoration: underline; }
+
+.lesson-card .block {
+  margin: 0;
+  color: var(--ink);
+}
+
+.lesson-card .meta {
+  margin: 0.35rem 0 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.lesson-card .links { margin: 0.35rem 0 0; font-size: 0.95rem; }
+.lesson-card .links a { margin-right: 0.9rem; }
+.lesson-card .coming-soon { color: var(--muted); font-size: 0.9rem; }
+
+/* Lesson page sections */
+
+.lesson-head .episode-tag {
+  display: inline-block;
+  background: var(--sunrise);
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.9rem;
+  border-radius: 999px;
+  padding: 0.15rem 0.7rem;
+}
+
+.lesson-head .air-date { color: var(--muted); margin: 0.5rem 0 0; }
+.lesson-head .watch-links { margin: 0.75rem 0 0; }
+.lesson-head .watch-links a { margin-right: 1rem; }
+
+.block-quote {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin: 0.75rem 0;
+}
+
+.key-facts { margin: 1rem 0; }
+.key-facts li { margin-bottom: 0.6rem; }
+
+/* Interactive demos */
+
+.demo {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1rem 1.15rem;
+  margin: 1.25rem 0;
+}
+
+.demo h3 { margin-top: 0; }
+
+.demo svg {
+  display: block;
+  width: 100%;
+  max-width: 21rem;
+  height: auto;
+  margin: 0.5rem auto;
+  background: var(--sunrise-pale);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.demo svg .shape { stroke: var(--ink); stroke-width: 3; fill: none; stroke-linecap: round; }
+.demo svg .shape-fill { stroke: var(--ink); stroke-width: 3; fill: var(--ink); }
+.demo svg .sun { stroke: var(--sunrise); stroke-width: 3; fill: #ffd166; }
+
+.demo-step { transition: opacity 0.3s ease; }
+/* Steps hide only once JavaScript marks the demo interactive,
+   so with JavaScript off the full picture still shows. */
+.demo.interactive .demo-step { opacity: 0; }
+.demo.interactive .demo-step.shown { opacity: 1; }
+
+.demo-caption {
+  min-height: 2.6em;
+  font-weight: 600;
+  text-align: center;
+  margin: 0.5rem 0 0.75rem;
+}
+
+.demo-controls { text-align: center; }
+.demo-controls .step-count { display: block; margin-top: 0.5rem; font-size: 0.9rem; color: var(--muted); }
+
+/* Buttons */
+
+.btn {
+  display: inline-block;
+  background: var(--sunrise);
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  padding: 0.6rem 1.2rem;
+  font-size: 1rem;
+  font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.btn:hover { background: var(--sunrise-dark); color: #fff; }
+.btn:disabled { background: #c9b8a6; cursor: default; }
+
+.btn-secondary {
+  background: var(--paper);
+  color: var(--sunrise-dark);
+  border: 2px solid var(--sunrise);
+}
+
+.btn-secondary:hover { background: var(--sunrise-soft); color: var(--sunrise-dark); }
+
+/* Challenge timer and draw canvas */
+
+.challenge-box {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1rem 1.15rem;
+  margin: 1rem 0;
+}
+
+.timer-display {
+  font-size: 2.5rem;
+  font-weight: 800;
+  text-align: center;
+  margin: 0.5rem 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.timer-message { text-align: center; font-weight: 600; min-height: 1.6em; }
+.timer-controls { text-align: center; }
+
+.draw-canvas {
+  display: block;
+  width: 100%;
+  max-width: 40rem;
+  height: 12rem;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  touch-action: none;
+  cursor: crosshair;
+}
+
+/* Lesson navigation */
+
+.lesson-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
+}
+
+/* Video link coming soon (hub cards and lesson heads alike) */
+
+.coming-soon { color: var(--muted); font-size: 0.95rem; }
+
+/* Spanish: cognate cards, matcher, sentence tiles */
+
+.word-cards {
+  display: grid;
+  gap: 0.75rem;
+  margin: 0.75rem 0;
+}
+
+@media (min-width: 40rem) {
+  .word-cards { grid-template-columns: 1fr 1fr; }
+}
+
+.word-card {
+  background: var(--sunrise-pale);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  text-align: center;
+}
+
+.word-es { display: block; font-size: 1.5rem; font-weight: 800; }
+.word-en { display: block; color: var(--muted); }
+
+.match-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem 1rem;
+  margin: 1rem 0;
+}
+
+.match-btn {
+  display: block;
+  width: 100%;
+  margin: 0.35rem 0;
+  padding: 0.6rem;
+  background: #fff;
+  border: 2px solid var(--line);
+  border-radius: 8px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.match-btn.selected { border-color: var(--sunrise); background: var(--sunrise-soft); }
+.match-btn.matched { border-color: var(--green); background: #e8f5e9; color: var(--green); }
+
+.match-message { text-align: center; font-weight: 600; min-height: 1.6em; }
+
+.sentence-row { text-align: center; margin: 1rem 0; }
+
+.word-tile {
+  display: inline-block;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 0.4rem 0.8rem;
+  margin: 0.2rem;
+  font-weight: 700;
+  font-size: 1.15rem;
+}
+
+.sentence-meaning { font-weight: 600; }
+
+/* Drums: tap pads and roll buttons */
+
+.drum-pads {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  margin: 1rem 0;
+}
+
+.drum-pad {
+  width: 8rem;
+  height: 8rem;
+  border-radius: 50%;
+  background: #fff;
+  border: 3px solid var(--sunrise);
+  color: var(--sunrise-dark);
+  font-size: 1.6rem;
+  font-weight: 800;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.drum-pad.hit { background: var(--sunrise); color: #fff; }
+
+.pad-hand { display: block; font-size: 0.85rem; font-weight: 600; }
+
+.tap-log { text-align: center; font-weight: 600; min-height: 1.6em; margin: 0.75rem 0 0; }
+
+/* Piano: keyboard, chord buttons, chord panels */
+
+.piano-keys { max-width: 26rem !important; }
+
+.pkey-white { fill: #fff; stroke: var(--ink); stroke-width: 1.5; cursor: pointer; }
+.pkey-black { fill: var(--ink); }
+.pkey-white.lit { fill: #ffd166; stroke: var(--sunrise); stroke-width: 3; }
+.pkey-white.played { fill: var(--sunrise-soft); }
+
+.key-label { font-size: 13px; font-weight: 700; fill: var(--ink); text-anchor: middle; pointer-events: none; }
+.key-group-label { font-size: 12px; fill: var(--muted); text-anchor: middle; }
+
+.chord-buttons {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 1rem 0;
+}
+
+.btn.active { background: var(--sunrise-dark); }
+
+.chord-info {
+  background: var(--sunrise-pale);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  margin: 0.75rem 0;
+  font-weight: 600;
+  text-align: center;
+}
+
+.chord-panel {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  margin: 0.75rem 0;
+}
+
+.chord-panel.off { display: none; }
+
+/* Guitar: fretboard diagrams */
+
+.fret-string { stroke: var(--ink); stroke-width: 2; }
+.fret-wire { stroke: var(--ink); stroke-width: 1.5; }
+.fret-nut { fill: var(--ink); }
+.finger-dot { fill: var(--sunrise); stroke: #fff; stroke-width: 2; }
+.finger-label { fill: #fff; font-weight: 800; font-size: 13px; text-anchor: middle; }
+.fret-mark { fill: var(--sunrise-dark); font-weight: 800; font-size: 16px; text-anchor: middle; }
+.string-num { fill: var(--muted); font-size: 12px; font-weight: 700; text-anchor: middle; }
+
+.lesson-nav a { font-weight: 700; }
+.lesson-nav .nav-next { margin-left: auto; }
+
+/* Footer */
+
+.site-footer {
+  margin-top: 2.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+/* Cooking: the soup bowl */
+
+.soup-fill { fill: #f7cf8e; stroke: var(--ink); stroke-width: 3; }
+.salt-dot { fill: #fff; stroke: var(--ink); stroke-width: 1.5; }
+.steam { stroke: var(--muted); stroke-width: 3; fill: none; stroke-linecap: round; }
+
+/* Photography: centered photo and thirds photo */
+
+.photo-sky { fill: #d6eaf8; }
+.photo-field { fill: #b7d9a8; }
+.photo-trunk { fill: #7a5230; }
+.photo-leaves { fill: #5b8c4a; stroke: var(--ink); stroke-width: 2; }
+.grid-line { stroke: #fff; stroke-width: 2; opacity: 0.9; }
+.grid-dot { fill: var(--sunrise); stroke: #fff; stroke-width: 2; }
+.photo-view.off { display: none; }
+.photo-controls { text-align: center; }
+.photo-controls .btn { margin: 0.25rem; }
+.photo-caption { text-align: center; font-weight: 600; min-height: 2.6em; margin: 0.5rem 0 0.75rem; }
+
+/* Writing: the write-your-own box */
+
+.write-box textarea {
+  display: block;
+  width: 100%;
+  min-height: 5rem;
+  font: inherit;
+  padding: 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--ink);
+}
+
+.word-count { text-align: center; font-weight: 800; font-size: 1.2rem; margin: 0.75rem 0 0; }
+.word-note { text-align: center; font-weight: 600; min-height: 1.6em; margin: 0.25rem 0 0; }
+
+/* Singing: the staff and the tuner */
+
+.staff-line { stroke: var(--ink); stroke-width: 1.5; }
+.clef { font-size: 62px; fill: var(--ink); }
+.note-head { fill: var(--ink); }
+.note-stem { stroke: var(--ink); stroke-width: 2; }
+.note-label { font-size: 15px; font-weight: 800; fill: var(--ink); }
+.staff-caption { font-size: 13px; fill: var(--muted); }
+
+.tuner-arc { stroke: var(--ink); stroke-width: 2; fill: none; }
+.tuner-tick { stroke: var(--ink); stroke-width: 2; }
+.tuner-needle {
+  stroke: var(--ink);
+  stroke-width: 3;
+  stroke-linecap: round;
+  transform: rotate(-35deg);
+  transform-origin: 150px 130px;
+  transition: transform 1.2s ease, stroke 0.6s ease;
+}
+.tuner-needle.on-pitch { transform: rotate(0deg); stroke: var(--green); }
+.tuner-pivot { fill: var(--ink); }
+.tuner-label { font-size: 13px; fill: var(--muted); text-anchor: middle; }
+.tuner-message { text-align: center; font-weight: 600; min-height: 1.6em; }
+
+/* Public speaking: the breathing circle */
+
+.breath-circle {
+  width: 9rem;
+  height: 9rem;
+  border-radius: 50%;
+  background: var(--sunrise-soft);
+  border: 3px solid var(--sunrise);
+  margin: 1rem auto;
+  transition: transform 4s ease-in-out;
+}
+
+.breath-circle.breathing-in { transform: scale(1.35); }
+
+.breath-phase { text-align: center; font-weight: 600; min-height: 2.6em; margin: 0.5rem 0 0; }
+.breath-count { text-align: center; font-size: 2rem; font-weight: 800; min-height: 1.2em; margin: 0; font-variant-numeric: tabular-nums; }
+.breath-sentence { text-align: center; font-size: 1.2rem; font-weight: 700; }
+
+/* The calm sentence hides only once JavaScript marks the breath
+   interactive, so with JavaScript off it still reads complete. */
+.breath.interactive .breath-sentence { opacity: 0; transition: opacity 0.5s ease; }
+.breath.interactive .breath-sentence.shown { opacity: 1; }
+
+/* Coding: the runnable print line */
+
+.code-label { display: block; font-weight: 700; margin: 0.75rem 0 0.35rem; }
+
+.code-input {
+  display: block;
+  width: 100%;
+  font: inherit;
+  font-family: ui-monospace, "Courier New", monospace;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--ink);
+}
+
+.code-output {
+  background: var(--ink);
+  color: #fff;
+  border-radius: 8px;
+  padding: 0.9rem 1rem;
+  margin: 1rem 0 0;
+  font-family: ui-monospace, "Courier New", monospace;
+  font-size: 1.05rem;
+  white-space: pre-wrap;
+  word-break: break-word;
+  min-height: 3rem;
+}
+
+/* Chess: the board */
+
+.chess-board {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  max-width: 26rem;
+  margin: 0.75rem auto;
+  border: 2px solid var(--ink);
+}
+
+.chess-square {
+  aspect-ratio: 1;
+  border: none;
+  padding: 0;
+  font-size: 1.7rem;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.chess-square.sq-light { background: #f0d9b5; }
+.chess-square.sq-dark { background: #b58863; }
+.chess-square.rook-here { box-shadow: inset 0 0 0 3px var(--sunrise); }
+.chess-square.check-line { box-shadow: inset 0 0 0 3px var(--sunrise); background: #ffd166; }
+
+.chess-count { text-align: center; font-weight: 800; margin: 0.75rem 0 0; }
+.chess-message { text-align: center; font-weight: 600; min-height: 2.6em; margin: 0.5rem 0 0.75rem; }
+
+/* Swimming: the float, seen from above */
+
+.water-bg { fill: #cfe8f5; }
+.float-head { fill: #f2c79b; stroke: var(--ink); stroke-width: 2; }
+.float-face { stroke: var(--ink); stroke-width: 2; fill: none; stroke-linecap: round; }
+.float-body { fill: #f2c79b; stroke: var(--ink); stroke-width: 2; }
+.float-arm { stroke: var(--ink); stroke-width: 5; stroke-linecap: round; }
+.wave-line { stroke: #7fb3d5; stroke-width: 3; fill: none; stroke-linecap: round; }
+
+/* Math: apples, coins, and group counts */
+
+.apple { fill: #d64541; stroke: var(--ink); stroke-width: 2; }
+.apple-stem { stroke: #5b8c4a; stroke-width: 3; stroke-linecap: round; }
+.coin { fill: #ffd166; stroke: var(--ink); stroke-width: 2; }
+.group-bracket { stroke: var(--sunrise-dark); stroke-width: 3; fill: none; stroke-linecap: round; }
+.count-num { font-size: 28px; font-weight: 800; fill: var(--sunrise-dark); text-anchor: middle; }
+
+/* Juggling: the toss arc */
+
+.toss-arc { stroke: var(--muted); stroke-width: 2; stroke-dasharray: 5 5; fill: none; }
+.hand { fill: #f2c79b; stroke: var(--ink); stroke-width: 2; }
+.juggle-ball { fill: var(--sunrise); stroke: var(--ink); stroke-width: 2; }
+.juggle-label { font-size: 12px; fill: var(--muted); text-anchor: middle; }
+.juggle-message { text-align: center; font-weight: 600; min-height: 1.6em; margin: 0.5rem 0 0; }
+.juggle-count { text-align: center; font-weight: 800; margin: 0.25rem 0 0; }
+
+/* Dancing: the beat stepper */
+
+.beat-row {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  margin: 1rem 0;
+}
+
+.beat-box {
+  width: 4.5rem;
+  height: 4.5rem;
+  border: 2px solid var(--line);
+  border-radius: 12px;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.beat-box .beat-num { font-size: 1.5rem; font-weight: 800; }
+.beat-box .beat-foot-label { font-size: 0.8rem; color: var(--muted); font-weight: 700; }
+.beat-box.current { border-color: var(--sunrise); background: var(--sunrise-soft); }
+.beat-box.current .beat-num { color: var(--sunrise-dark); }
+
+.dance-foot { text-align: center; font-size: 1.3rem; font-weight: 800; min-height: 1.6em; margin: 0.5rem 0 0; }
+.dance-count { text-align: center; font-weight: 700; color: var(--muted); margin: 0.25rem 0 0; }
+
+/* Reading music: the note finder */
+
+.key-highlight { fill: rgba(232, 93, 4, 0.18); stroke: var(--sunrise); stroke-width: 3; }
+
+.read-note { transition: opacity 0.3s ease; }
+/* Notes hide only once JavaScript marks the finder interactive,
+   so with JavaScript off the whole staff still reads complete. */
+.readmusic.interactive .read-note { opacity: 0; }
+.readmusic.interactive .read-note.shown { opacity: 1; }
+
+.read-caption { text-align: center; font-weight: 600; min-height: 2.6em; margin: 0.5rem 0 0.75rem; }
+
+/* Meditation: the breathing circle and the wandering mind */
+
+.meditate-message { text-align: center; font-weight: 600; min-height: 1.6em; margin: 0.75rem 0 0; }
+.meditate-count { text-align: center; font-weight: 800; margin: 0.5rem 0 0; }
+
+/* Budgeting: the list built line by line */
+
+.budget-line {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 700;
+  font-size: 1.15rem;
+  margin: 0.35rem 0;
+}
+
+.budget-run { color: var(--muted); font-weight: 600; margin: 0.25rem 0 0.75rem; }
+
+.budget-total {
+  font-size: 1.7rem;
+  font-weight: 800;
+  color: var(--sunrise-dark);
+  text-align: center;
+  margin: 1rem 0 0.25rem;
+}
+
+/* Sign language: handshape diagrams */
+
+.hand-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+  margin: 1rem 0;
+}
+
+@media (min-width: 40rem) {
+  .hand-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+.hand-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 0.75rem;
+  text-align: center;
+}
+
+.hand-card svg {
+  width: 100%;
+  max-width: 8rem;
+  height: auto;
+  margin: 0 auto;
+}
+
+.hand-palm { fill: #f2c79b; stroke: var(--ink); stroke-width: 2; }
+.hand-line { stroke: var(--ink); stroke-width: 6; stroke-linecap: round; fill: none; }
+.hand-arc { stroke: var(--ink); stroke-width: 6; stroke-linecap: round; fill: none; }
+.hand-letter { font-size: 18px; font-weight: 800; fill: var(--ink); text-anchor: middle; }
+.hand-desc { font-size: 0.95rem; margin: 0.5rem 0 0; text-align: left; }
+
+/* Whistling: the tongue, the air stream, the puff */
+
+.whistle-tongue { fill: #f2c79b; stroke: var(--ink); stroke-width: 2; }
+.air-stream { stroke: var(--sunrise); stroke-width: 3; fill: none; stroke-linecap: round; }
+.air-puff { fill: #d6eaf8; stroke: var(--muted); stroke-width: 2; }
+.whistle-label { font-size: 13px; fill: var(--muted); text-anchor: middle; }
+.whistle-step { transition: opacity 0.3s ease; }
+/* The two air pictures hide only once JavaScript marks the whistle
+   interactive, so with JavaScript off nothing is hidden. */
+.whistle.interactive .whistle-step { opacity: 0; }
+.whistle.interactive .whistle-step.shown { opacity: 1; }
+.whistle-message { text-align: center; font-weight: 600; min-height: 2.6em; margin: 0.5rem 0 0.75rem; }
+
+/* Origami: the paper, the crease, the fold arrow */
+
+.paper { fill: #fff; stroke: var(--ink); stroke-width: 2; }
+.paper-shade { fill: var(--sunrise-soft); stroke: var(--ink); stroke-width: 2; }
+.crease { stroke: var(--sunrise-dark); stroke-width: 2; stroke-dasharray: 6 4; fill: none; }
+.fold-edge { stroke: var(--ink); stroke-width: 3; fill: none; }
+.fold-arrow { stroke: var(--sunrise); stroke-width: 3; fill: none; }
+.fold-arrow-head { fill: var(--sunrise); }
+.paper-label { font-size: 15px; font-weight: 800; fill: var(--ink); text-anchor: middle; }
+
+/* Magic: the cards on the table */
+
+.magic-table {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: center;
+  align-items: flex-start;
+  margin: 1rem 0;
+  min-height: 5.5rem;
+}
+
+.magic-pile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.magic-pile-label { font-size: 0.9rem; color: var(--muted); font-weight: 700; margin: 0; }
+
+.magic-card {
+  width: 3.6rem;
+  height: 5rem;
+  background: #fff;
+  border: 2px solid var(--ink);
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.magic-card .rank { font-size: 1.3rem; }
+.magic-card .suit { font-size: 1.3rem; }
+.magic-card.red { color: #c0392b; }
+.magic-card.black { color: var(--ink); }
+.magic-card.magic-back { background: var(--sunrise); color: #fff; border-color: var(--sunrise-dark); }
+.magic-card.magic-back .rank { font-size: 1.6rem; }
+
+.magic-message { text-align: center; font-weight: 600; min-height: 2.6em; margin: 0.5rem 0 0.75rem; }
+
+/* The fallback steps hide only once JavaScript marks the trick
+   interactive, so with JavaScript off the trick still reads complete. */
+.magic.interactive .magic-fallback { display: none; }
+
+/* Harmonica: the body, the holes, the numbers */
+
+.harm-body { fill: #d8d8d8; stroke: var(--ink); stroke-width: 2; }
+.harm-hole { fill: #fff; stroke: var(--ink); stroke-width: 2; cursor: pointer; }
+.harm-hole.target { stroke: var(--sunrise); stroke-width: 3; stroke-dasharray: 4 3; }
+.harm-hole.lit { fill: #ffd166; }
+.harm-hole.found { fill: var(--sunrise); }
+.harm-num { font-size: 13px; font-weight: 800; fill: var(--ink); text-anchor: middle; }
+.harm-label { font-size: 13px; fill: var(--muted); }
+.harm-message { text-align: center; font-weight: 600; min-height: 2.6em; margin: 0.5rem 0 0.75rem; }
+
+/* Ukulele: horizontal fretboard labels and the strum arrow */
+
+.string-label { fill: var(--sunrise-dark); font-size: 14px; font-weight: 800; text-anchor: middle; }
+.fret-num { fill: var(--muted); font-size: 12px; font-weight: 700; text-anchor: middle; }
+.strum-arrow { stroke: var(--sunrise); stroke-width: 3; fill: none; }
+.strum-arrow-head { fill: var(--sunrise); }
+.uke-message { text-align: center; font-weight: 600; min-height: 1.6em; margin: 0.5rem 0 0.75rem; }
+
+/* Beatboxing: the kick count and the four-beat boxes */
+
+.beatbox-count { text-align: center; font-weight: 800; margin: 0.75rem 0 0; }
+.beatbox-message { text-align: center; font-weight: 600; min-height: 1.6em; margin: 0.5rem 0 0.75rem; }
+
+/* Poetry: the image, one word at a time */
+
+.poetry-words { text-align: center; margin: 1rem 0; }
+.poetry-word { transition: opacity 0.3s ease; }
+/* Words hide only once JavaScript marks the poem interactive,
+   so with JavaScript off the whole image still reads complete. */
+.poetry.interactive .poetry-word { opacity: 0; }
+.poetry.interactive .poetry-word.shown { opacity: 1; }
+.poetry-count { display: block; text-align: center; margin-top: 0.5rem; font-size: 0.9rem; color: var(--muted); }
+.poetry-message { text-align: center; font-weight: 600; min-height: 1.6em; margin: 0.5rem 0 0.75rem; }
+
+/* Running: the run-walk plan timer */
+
+.runwalk-phase { text-align: center; font-size: 1.5rem; font-weight: 800; margin: 0.5rem 0 0; }
+.runwalk-round { text-align: center; font-weight: 700; color: var(--muted); margin: 0.25rem 0 0; }
+.runwalk-message { text-align: center; font-weight: 600; min-height: 2.6em; margin: 0.5rem 0 0.75rem; }
+
+/* Gardening: the seed, the water, the damp soil */
+
+.seed-dot { fill: #d9a05b; stroke: var(--ink); stroke-width: 2; }
+.water-drop { fill: #7fb3d5; stroke: var(--ink); stroke-width: 2; }
+.soil-dark { fill: #8a6b4f; stroke: var(--ink); stroke-width: 2; }
+
+/* Acting: the line, flat and meant */
+
+.acting-line { text-align: center; font-size: 1.6rem; font-weight: 700; margin: 1rem 0; min-height: 1.6em; transition: font-size 0.3s ease, color 0.3s ease; }
+.acting-line.flat { color: var(--muted); font-size: 1.2rem; font-weight: 400; }
+.acting-line.meant { color: var(--sunrise-dark); font-size: 2rem; }
+.acting-message { text-align: center; font-weight: 600; min-height: 2.6em; margin: 0.5rem 0 0.75rem; }
