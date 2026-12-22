@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<!--
+  LESSON 17: Reading music - built from lesson-template.html (Episode 1, Drawing).
+  Every fact comes from content/CONTENT_INVENTORY.md. Nothing added,
+  nothing invented. No em dashes in any user-visible text. Nothing is sold.
+  FLAG 2 is binding here: the staff is shown and named as the treble clef,
+  because middle C below the staff on a ledger line is true in treble
+  clef only. The visitor finds middle C, then steps up to D and E.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 17: Reading music - You Already Can</title>
+<meta name="description" content="You already can read music a little. Middle C.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+
+<header class="site-header">
+  <p class="crumb"><a href="index.html">&larr; All 30 lessons</a></p>
+  <div class="series-name">You Already Can</div>
+</header>
+
+<main>
+
+<!-- SLOT 1: Lesson head -->
+<header class="lesson-head">
+  <span class="episode-tag">Episode 17</span>
+  <h1>You Already Can Read Music a Little, You Just Don't Know It Yet</h1>
+  <p class="air-date">Thu Jan 7, 2027, 11:00 AM ET</p>
+  <p class="coming-soon">Video link coming soon</p>
+</header>
+
+<!-- SLOT 2: The building block -->
+<section>
+  <h2>The building block</h2>
+  <p class="block-quote">"Middle C."</p>
+  <ul class="key-facts">
+    <li>The keyboard: black keys come in groups of two and three. "Find a group of two black keys. The white key just to the left of that pair is a C. Now find the C right in the middle of the keyboard. That is middle C."</li>
+    <li>The staff: five lines. "Middle C sits just below the staff, on one short little line all by itself. Musicians call that a ledger line. The note is a small oval sitting on that line." This staff is in the treble clef. In the treble clef, middle C sits just below the staff on its ledger line.</li>
+    <li>The read: the note on that little line below the staff is the same middle C just pressed on the keyboard. "Now step up one space and you are on D. One more step, onto the bottom line, and you are on E." So the first three notes read are C, D, and E.</li>
+  </ul>
+</section>
+
+<!-- SLOT 3: The interactive visual -->
+<section>
+  <h2>Find middle C, then read it</h2>
+  <p>Press "Find the next note" and watch the same note appear on the keyboard and on the staff, one step at a time. Middle C first, then D, then E.</p>
+
+  <div class="demo readmusic" data-readmusic
+    data-read-caption-1="Middle C. Find the two black keys, then the C to the left. On the staff, middle C sits just below, on one short little line all by itself. Musicians call that a ledger line."
+    data-read-caption-2="Now step up one space and you are on D."
+    data-read-caption-3="One more step, onto the bottom line, and you are on E. The first three notes read are C, D, and E.">
+    <h3>Middle C on the keyboard</h3>
+    <svg class="piano-keys" viewBox="0 0 320 165" role="img" aria-label="A piano keyboard with one octave. The first C is middle C.">
+      <text x="60" y="18" class="key-group-label">group of two black keys</text>
+      <text x="200" y="18" class="key-group-label">group of three black keys</text>
+      <g>
+        <rect class="pkey-white" data-note="C4" x="0" y="30" width="40" height="120"></rect>
+        <rect class="pkey-white" data-note="D4" x="40" y="30" width="40" height="120"></rect>
+        <rect class="pkey-white" data-note="E4" x="80" y="30" width="40" height="120"></rect>
+        <rect class="pkey-white" data-note="F4" x="120" y="30" width="40" height="120"></rect>
+        <rect class="pkey-white" data-note="G4" x="160" y="30" width="40" height="120"></rect>
+        <rect class="pkey-white" data-note="A4" x="200" y="30" width="40" height="120"></rect>
+        <rect class="pkey-white" data-note="B4" x="240" y="30" width="40" height="120"></rect>
+        <rect class="pkey-white" data-note="C5" x="280" y="30" width="40" height="120"></rect>
+        <rect class="pkey-black" x="28" y="30" width="24" height="75"></rect>
+        <rect class="pkey-black" x="68" y="30" width="24" height="75"></rect>
+        <rect class="pkey-black" x="148" y="30" width="24" height="75"></rect>
+        <rect class="pkey-black" x="188" y="30" width="24" height="75"></rect>
+        <rect class="pkey-black" x="228" y="30" width="24" height="75"></rect>
+        <text x="20" y="140" class="key-label">C</text>
+        <text x="60" y="140" class="key-label">D</text>
+        <text x="100" y="140" class="key-label">E</text>
+        <text x="140" y="140" class="key-label">F</text>
+        <text x="180" y="140" class="key-label">G</text>
+        <text x="220" y="140" class="key-label">A</text>
+        <text x="260" y="140" class="key-label">B</text>
+        <text x="300" y="140" class="key-label">C</text>
+        <rect class="read-note key-highlight" data-read-note-stage="1" x="0" y="30" width="40" height="120"></rect>
+        <rect class="read-note key-highlight" data-read-note-stage="2" x="40" y="30" width="40" height="120"></rect>
+        <rect class="read-note key-highlight" data-read-note-stage="3" x="80" y="30" width="40" height="120"></rect>
+      </g>
+    </svg>
+    <p>Tap the C, D, and E keys to hear each note.</p>
+
+    <h3>Middle C on the staff</h3>
+    <p>This is the treble clef. The staff below is in the treble clef, and in the treble clef the note on the little line below the staff is middle C.</p>
+    <svg viewBox="0 0 300 170" role="img" aria-label="A five-line staff in the treble clef, with middle C on its ledger line below, then D in the space above, then E on the bottom line">
+      <text x="28" y="106" class="clef" aria-label="Treble clef">&#119070;</text>
+      <g>
+        <line x1="60" y1="60" x2="290" y2="60" class="staff-line"></line>
+        <line x1="60" y1="72" x2="290" y2="72" class="staff-line"></line>
+        <line x1="60" y1="84" x2="290" y2="84" class="staff-line"></line>
+        <line x1="60" y1="96" x2="290" y2="96" class="staff-line"></line>
+        <line x1="60" y1="108" x2="290" y2="108" class="staff-line"></line>
+      </g>
+      <g class="read-note" data-read-note-stage="1">
+        <line x1="150" y1="132" x2="190" y2="132" class="staff-line"></line>
+        <ellipse cx="170" cy="132" rx="10" ry="7" class="note-head"></ellipse>
+        <text x="200" y="137" class="note-label">C</text>
+      </g>
+      <g class="read-note" data-read-note-stage="2">
+        <ellipse cx="170" cy="120" rx="10" ry="7" class="note-head"></ellipse>
+        <text x="200" y="125" class="note-label">D</text>
+      </g>
+      <g class="read-note" data-read-note-stage="3">
+        <ellipse cx="170" cy="108" rx="10" ry="7" class="note-head"></ellipse>
+        <text x="200" y="113" class="note-label">E</text>
+      </g>
+      <text x="20" y="158" class="staff-caption">Treble clef. C sits on its ledger line below the staff.</text>
+    </svg>
+    <p class="read-caption" data-read-caption>Press the button to find middle C.</p>
+    <div class="demo-controls">
+      <button type="button" class="btn" data-read-next>Find the next note</button>
+      <button type="button" class="btn btn-secondary" data-read-reset>Start over</button>
+      <span class="step-count" data-read-count></span>
+    </div>
+  </div>
+
+  <p>The note on that little line below the staff is the same middle C just pressed on the keyboard.</p>
+</section>
+
+<!-- SLOT 4: The yet line -->
+<section>
+  <h2>One word changes it</h2>
+  <p class="yet-line">"Not I can't read music. I can't read music yet."</p>
+  <p>Carol Dweck wrote a book called <em>Mindset</em>. In it she says the difference between people who learn and people who stop is one word. Yet. The moment you say yet, your brain stops defending the story that you are not a music person, and starts looking for the next small step. You did not need to read a whole page of music. You needed one note and permission to find it. That is what yet does. It turns a wall into a door.</p>
+</section>
+
+<!-- SLOT 5: The 60-second challenge -->
+<section>
+  <h2>Try it now: 60 seconds</h2>
+  <div class="challenge-box" data-timer data-timer-done="Time is up. You found middle C, and you read it. That is reading music.">
+    <p>Grab any keyboard, a keyboard app on your phone, or a printed staff. Find middle C, press it, and read it on the staff. Find the two black keys, then the C to the left. Find the little line below the staff, then the note sitting on it.</p>
+    <p class="timer-display" data-timer-display>1:00</p>
+    <p class="timer-message" data-timer-message></p>
+    <div class="timer-controls">
+      <button type="button" class="btn" data-timer-start>Start the 60-second challenge</button>
+    </div>
+  </div>
+</section>
+
+<!-- SLOT 6: Bible grounding -->
+<section>
+  <h2>Grounded</h2>
+  <p>"The Bible says to make a joyful noise to the Lord. It never says the noise has to be perfect first."</p>
+</section>
+
+<!-- SLOT 7: Identity close -->
+<section>
+  <p class="feature-line">"You already can read music a little. You just did not know it yet."</p>
+  <p>Next lesson: Meditation. One breath, noticed.</p>
+</section>
+
+<!-- SLOT 8: Lesson navigation -->
+<nav class="lesson-nav" aria-label="Lesson navigation">
+  <a class="nav-prev" href="yacs16-dancing.html">&larr; Previous lesson: Dancing</a>
+  <a class="nav-next" href="yacs18-meditation.html">Next lesson: Meditation &rarr;</a>
+</nav>
+
+</main>
+
+<footer class="site-footer">
+  <p>Free. Nothing is sold here, and there is nothing to buy. The lessons come from the You Already Can video series on YouTube: <a href="https://www.youtube.com/@NJShell2">@NJShell2</a>. <a href="index.html">Back to all 30 lessons</a>.</p>
+</footer>
+
+</div>
+<script src="site.js"></script>
+</body>
+</html>
