@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<!--
+  LESSON 21: Whistling - built from lesson-template.html (Episode 1, Drawing).
+  Every fact comes from content/CONTENT_INVENTORY.md. Nothing added,
+  nothing invented. No em dashes in any user-visible text. Nothing is sold.
+  The visitor builds the whistle piece by piece, lips in a small circle,
+  tongue flat, thin steady breath, then the note, and compares a thin
+  steady stream with a big puff.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 21: Whistling - You Already Can</title>
+<meta name="description" content="You already can whistle a little. One steady breath through a small hole.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+
+<header class="site-header">
+  <p class="crumb"><a href="index.html">&larr; All 30 lessons</a></p>
+  <div class="series-name">You Already Can</div>
+</header>
+
+<main>
+
+<!-- SLOT 1: Lesson head -->
+<header class="lesson-head">
+  <span class="episode-tag">Episode 21</span>
+  <h1>You Already Can Whistle a Little, You Just Don't Know It Yet</h1>
+  <p class="air-date">Mon Jan 11, 2027, 11:00 AM ET</p>
+  <p class="coming-soon">Video link coming soon</p>
+</header>
+
+<!-- SLOT 2: The building block -->
+<section>
+  <h2>The building block</h2>
+  <p class="block-quote">"One steady breath through a small hole."</p>
+  <ul class="key-facts">
+    <li>The small hole: "Pucker your lips like you are about to kiss the air, or like you are saying the word ooh. Make the hole small, small like a pea, not big like a yawn. Your tongue rests behind your bottom teeth, ready to lift a little and steer the note. That little round hole is the whole instrument."</li>
+    <li>The steady breath: "Do not blow hard, like blowing out birthday candles. One steady breath, slow and even, like you are fogging a mirror on a cold morning. Gentle. Steady. The same speed all the way through. Hold your hand in front of your mouth: it should feel a thin, steady stream, not a big puff."</li>
+    <li>The note: "Small hole, steady breath, and listen. At first there may be nothing but air. Nudge the hole a little smaller. Slow the breath a little more. And then, there it is. A thin, clear note, hiding inside the air. Lift your tongue a little and the note goes up. Drop it a little and the note goes down. The hole makes the note. Your tongue steers it."</li>
+  </ul>
+</section>
+
+<!-- SLOT 3: The interactive visual -->
+<section>
+  <h2>The hole, the breath, the note</h2>
+  <p>Press "Show the next piece" and watch the whistle take shape, one piece at a time.</p>
+
+  <div class="demo" data-demo data-start-caption="Press the button to see the first piece." data-count-word="parts shown">
+    <h3>Build the whistle</h3>
+    <svg viewBox="0 0 200 200" role="img" aria-label="Lips in a small circle, tongue flat, and a thin steady breath">
+      <g class="demo-step" data-caption="Pucker your lips like you are about to kiss the air, or like you are saying the word ooh. Make the hole small, small like a pea, not big like a yawn.">
+        <circle cx="70" cy="95" r="26" class="shape"></circle>
+        <circle cx="70" cy="95" r="5" class="shape-fill"></circle>
+      </g>
+      <g class="demo-step" data-caption="Your tongue rests behind your bottom teeth, ready to lift a little and steer the note. That little round hole is the whole instrument.">
+        <rect x="44" y="132" width="52" height="12" rx="6" class="whistle-tongue"></rect>
+      </g>
+      <g class="demo-step" data-caption="One steady breath, slow and even, like you are fogging a mirror on a cold morning. Gentle. Steady. The same speed all the way through.">
+        <line x1="100" y1="95" x2="172" y2="95" class="air-stream"></line>
+      </g>
+      <g class="demo-step" data-caption="And then, there it is. A thin, clear note, hiding inside the air. Lift your tongue a little and the note goes up. Drop it a little and the note goes down. The hole makes the note. Your tongue steers it.">
+        <ellipse cx="150" cy="52" rx="9" ry="7" class="shape-fill"></ellipse>
+        <line x1="159" y1="52" x2="159" y2="20" class="shape"></line>
+      </g>
+    </svg>
+    <p class="demo-caption" data-step-caption></p>
+    <div class="demo-controls">
+      <button type="button" class="btn" data-next-step>Show the next piece</button>
+      <button type="button" class="btn btn-secondary" data-reset-demo>Start over</button>
+      <span class="step-count" data-step-count></span>
+    </div>
+  </div>
+
+  <h3>Thin and steady, not a big puff</h3>
+  <p>Hold your hand in front of your mouth. You should feel a thin, steady stream, not a big puff. Press a button and watch what the air does.</p>
+  <div class="demo whistle" data-whistle>
+    <svg viewBox="0 0 300 120" role="img" aria-label="A thin steady stream of air, and a big puff of air">
+      <circle cx="20" cy="60" r="8" class="shape-fill"></circle>
+      <g class="whistle-step" data-whistle-show="steady">
+        <line x1="32" y1="60" x2="280" y2="60" class="air-stream"></line>
+        <text x="160" y="40" class="whistle-label">thin, steady stream</text>
+      </g>
+      <g class="whistle-step" data-whistle-show="hard">
+        <circle cx="150" cy="60" r="20" class="air-puff"></circle>
+        <circle cx="185" cy="48" r="24" class="air-puff"></circle>
+        <circle cx="185" cy="74" r="18" class="air-puff"></circle>
+        <text x="160" y="108" class="whistle-label">big puff</text>
+      </g>
+    </svg>
+    <p class="whistle-message" data-whistle-message>Press a button and watch what the air does.</p>
+    <div class="demo-controls">
+      <button type="button" class="btn" data-whistle-btn="steady">Breathe out steady</button>
+      <button type="button" class="btn btn-secondary" data-whistle-btn="hard">Blow hard</button>
+    </div>
+  </div>
+</section>
+
+<!-- SLOT 4: The yet line -->
+<section>
+  <h2>One word changes it</h2>
+  <p class="yet-line">"Not I can't whistle. I can't whistle yet."</p>
+  <p>Carol Dweck wrote a book called <em>Mindset</em>. In it she says the difference between people who learn and people who stop is one word. Yet. The moment you say yet, your brain stops defending the story that you are not a whistling person, and starts looking for the next small step. You did not need talent to make that note. You needed a small hole and one steady breath. That is what yet does. It turns a wall into a door.</p>
+</section>
+
+<!-- SLOT 5: The 60-second challenge -->
+<section>
+  <h2>Try it now: 60 seconds</h2>
+  <div class="challenge-box" data-timer data-timer-done="Time is up. If all you hear is air, good. Air is the start.">
+    <p>Make one steady breath through a small hole, and listen for the note. Do not aim for a tune. Aim for one note. If all you hear is air, good. Air is the start. Slow down, make the hole a little smaller, and try again.</p>
+    <p class="timer-display" data-timer-display>1:00</p>
+    <p class="timer-message" data-timer-message></p>
+    <div class="timer-controls">
+      <button type="button" class="btn" data-timer-start>Start the 60-second challenge</button>
+    </div>
+  </div>
+</section>
+
+<!-- SLOT 6: Bible grounding -->
+<section>
+  <h2>Grounded</h2>
+  <p>"Psalm 150 says, let everything that has breath praise the Lord. God gave you the breath. You are just aiming it through a small hole."</p>
+</section>
+
+<!-- SLOT 7: Identity close -->
+<section>
+  <p class="feature-line">"You already can whistle a little. You just did not know it yet."</p>
+  <p>Next lesson: Origami. One fold. A valley fold.</p>
+</section>
+
+<!-- SLOT 8: Lesson navigation -->
+<nav class="lesson-nav" aria-label="Lesson navigation">
+  <a class="nav-prev" href="yacs20-sign-language.html">&larr; Previous lesson: Sign language</a>
+  <a class="nav-next" href="yacs22-origami.html">Next lesson: Origami &rarr;</a>
+</nav>
+
+</main>
+
+<footer class="site-footer">
+  <p>Free. Nothing is sold here, and there is nothing to buy. The lessons come from the You Already Can video series on YouTube: <a href="https://www.youtube.com/@NJShell2">@NJShell2</a>. <a href="index.html">Back to all 30 lessons</a>.</p>
+</footer>
+
+</div>
+<script src="site.js"></script>
+</body>
+</html>
