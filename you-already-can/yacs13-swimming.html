@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<!--
+  LESSON 13: Swimming - built from lesson-template.html (Episode 1, Drawing).
+  Every fact comes from content/CONTENT_INVENTORY.md. Nothing added,
+  nothing invented. No em dashes in any user-visible text. Nothing is sold.
+  The float is drawn from above: the person lies flat on the water, head
+  to the left, arms out wide like a starfish, and the three parts of the
+  position appear one at a time, exactly as the script teaches them.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 13: Swimming - You Already Can</title>
+<meta name="description" content="You already can swim a little. Floating. Lie back, and the water holds you up.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+
+<header class="site-header">
+  <p class="crumb"><a href="index.html">&larr; All 30 lessons</a></p>
+  <div class="series-name">You Already Can</div>
+</header>
+
+<main>
+
+<!-- SLOT 1: Lesson head -->
+<header class="lesson-head">
+  <span class="episode-tag">Episode 13</span>
+  <h1>You Already Can Swim a Little, You Just Don't Know It Yet</h1>
+  <p class="air-date">Sun Jan 3, 2027, 11:00 AM ET</p>
+  <p class="coming-soon">Video link coming soon</p>
+</header>
+
+<!-- SLOT 2: The building block -->
+<section>
+  <h2>The building block</h2>
+  <p class="block-quote">"Floating. Lie back, and the water holds you up."</p>
+  <ul class="key-facts">
+    <li>The float: a person lies back on the water, face up, arms out, and the water holds them. No kicking. No paddling. No fighting. Just lying there, the way you lie on a bed. You are not holding yourself up. The water is holding you up. And most bodies want to float. Your lungs are full of air, and air floats.</li>
+    <li>The position, three parts: One, chin up. Tip your chin toward the sky, so your face points up and your ears are in the water. Two, belly up. Push your belly toward the sky, so your hips come up near the surface. When your hips sink, your body tips upright and the float falls apart. Three, arms out wide, like a starfish. Wide arms steady you the way wide feet steady you when you stand. Chin up, belly up, arms out.</li>
+    <li>The breathing: the hard part is not the body, it is the brain. The brain says the water will drop you, so you tense up, and tensing up pulls your head up and your hips down, and that is what makes you sink. So breathe. Slow breath in through the nose. Slow breath out through the mouth. Let the shoulders drop.</li>
+  </ul>
+</section>
+
+<!-- SLOT 3: The interactive visual -->
+<section>
+  <h2>Build the float, one part at a time</h2>
+  <p>Press "Show the next part" and watch the float come together, chin up, belly up, arms out, the way the video teaches it.</p>
+
+  <div class="demo" data-demo data-count-word="parts of the float" data-start-caption="Press the button to float the first part.">
+    <h3>The float, from above</h3>
+    <svg viewBox="0 0 300 200" role="img" aria-label="A person floating on their back, seen from above">
+      <rect x="0" y="0" width="300" height="200" class="water-bg"></rect>
+      <g class="demo-step" data-caption="One, chin up. Tip your chin toward the sky, so your face points up and your ears are in the water.">
+        <circle cx="62" cy="100" r="17" class="float-head"></circle>
+        <path d="M 52 96 A 10 10 0 0 1 72 96" class="float-face"></path>
+      </g>
+      <g class="demo-step" data-caption="Two, belly up. Push your belly toward the sky, so your hips come up near the surface. When your hips sink, your body tips upright and the float falls apart.">
+        <rect x="80" y="91" width="118" height="18" rx="9" class="float-body"></rect>
+        <rect x="198" y="94" width="58" height="12" rx="6" class="float-body"></rect>
+      </g>
+      <g class="demo-step" data-caption="Three, arms out wide, like a starfish. Wide arms steady you the way wide feet steady you when you stand.">
+        <line x1="96" y1="100" x2="96" y2="56" class="float-arm"></line>
+        <line x1="96" y1="100" x2="96" y2="144" class="float-arm"></line>
+      </g>
+      <g class="demo-step" data-caption="Chin up, belly up, arms out. Now breathe. Slow breath in through the nose. Slow breath out through the mouth. Let the shoulders drop.">
+        <path d="M 15 30 q 12 -10 24 0 t 24 0 t 24 0 t 24 0 t 24 0 t 24 0 t 24 0 t 24 0 t 24 0 t 24 0 t 24 0" class="wave-line"></path>
+        <path d="M 15 172 q 12 -10 24 0 t 24 0 t 24 0 t 24 0 t 24 0 t 24 0 t 24 0 t 24 0 t 24 0 t 24 0 t 24 0" class="wave-line"></path>
+      </g>
+    </svg>
+    <p class="demo-caption" data-step-caption></p>
+    <div class="demo-controls">
+      <button type="button" class="btn" data-next-step>Show the next part</button>
+      <button type="button" class="btn btn-secondary" data-reset-demo>Start over</button>
+      <span class="step-count" data-step-count></span>
+    </div>
+  </div>
+
+  <p>No kicking. No paddling. No fighting. Just lying there, the way you lie on a bed. You are not holding yourself up. The water is holding you up.</p>
+</section>
+
+<!-- SLOT 4: The yet line -->
+<section>
+  <h2>One word changes it</h2>
+  <p class="yet-line">"Not I can't swim. I can't swim yet."</p>
+  <p>Carol Dweck wrote a book called <em>Mindset</em>. In it she says the difference between people who learn and people who stop is one word. Yet. The moment you say yet, your brain stops defending the story that you are not a swimming person, and starts looking for the next small step. You did not need lessons to lie back on the water. You needed stillness and permission to let the water hold you. That is what yet does. It turns a wall into a door.</p>
+</section>
+
+<!-- SLOT 5: The 60-second challenge -->
+<section>
+  <h2>Try it now: 60 seconds</h2>
+  <div class="challenge-box" data-timer data-timer-done="Time is up. You did nothing, and the water did everything.">
+    <p>If you are near a pool, get in the shallow end, lie back, and float. Chin up, belly up, arms out. If you are not near water, lie on your back on the floor, arms out wide, and practice the position for sixty seconds.</p>
+    <p class="timer-display" data-timer-display>1:00</p>
+    <p class="timer-message" data-timer-message></p>
+    <div class="timer-controls">
+      <button type="button" class="btn" data-timer-start>Start the 60-second challenge</button>
+    </div>
+  </div>
+</section>
+
+<!-- SLOT 6: Bible grounding -->
+<section>
+  <h2>Grounded</h2>
+  <p>"The Bible says, be still, and know that I am God. Floating is being still. You do nothing, and the water does everything."</p>
+</section>
+
+<!-- SLOT 7: Identity close -->
+<section>
+  <p class="feature-line">"You already can swim a little. You just did not know it yet."</p>
+  <p>Next lesson: Math. Counting is adding.</p>
+</section>
+
+<!-- SLOT 8: Lesson navigation -->
+<nav class="lesson-nav" aria-label="Lesson navigation">
+  <a class="nav-prev" href="yacs12-chess.html">&larr; Previous lesson: Chess</a>
+  <a class="nav-next" href="yacs14-math.html">Next lesson: Math &rarr;</a>
+</nav>
+
+</main>
+
+<footer class="site-footer">
+  <p>Free. Nothing is sold here, and there is nothing to buy. The lessons come from the You Already Can video series on YouTube: <a href="https://www.youtube.com/@NJShell2">@NJShell2</a>. <a href="index.html">Back to all 30 lessons</a>.</p>
+</footer>
+
+</div>
+<script src="site.js"></script>
+</body>
+</html>
