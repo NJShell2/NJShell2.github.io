@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<!--
+  LESSON 4: Piano - built from lesson-template.html (Episode 1, Drawing).
+  Every fact comes from content/CONTENT_INVENTORY.md. Nothing added,
+  nothing invented. No em dashes in any user-visible text. Nothing is sold.
+  FLAG 1 (binding): G is the white key between the first two black keys
+  of the group of three black keys, never the script's wrong landmark.
+  The white key just to the right of the two-black-key group is E, not G.
+  Chord sounds are made in the browser with plain JavaScript audio,
+  no sound files, no outside services.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 4: Piano - You Already Can</title>
+<meta name="description" content="You already can play piano a little. The three chords that play hundreds of songs. C, F, and G.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+
+<header class="site-header">
+  <p class="crumb"><a href="index.html">&larr; All 30 lessons</a></p>
+  <div class="series-name">You Already Can</div>
+</header>
+
+<main>
+
+<!-- SLOT 1: Lesson head -->
+<header class="lesson-head">
+  <span class="episode-tag">Episode 4</span>
+  <h1>You Already Can Play Piano a Little, You Just Don't Know It Yet</h1>
+  <p class="air-date">Fri Dec 25, 2026, 11:00 AM ET</p>
+  <p class="coming-soon">Video link coming soon</p>
+</header>
+
+<!-- SLOT 2: The building block -->
+<section>
+  <h2>The building block</h2>
+  <p class="block-quote">"The three chords that play hundreds of songs. C. F. And G."</p>
+  <p>That is it. That is the whole building block.</p>
+</section>
+
+<!-- SLOT 3: The interactive visual -->
+<section>
+  <h2>Three chords on the keyboard</h2>
+  <p>Look at the keyboard. The white keys repeat in groups. Press a chord to see it lit up on the keys, then press "Hear the chord" to hear it. Tap any white key to play that one note.</p>
+
+  <div class="demo" data-piano>
+    <svg class="piano-keys" viewBox="0 0 360 165" role="img" aria-label="A piano keyboard with one octave and one extra note">
+      <text x="60" y="18" class="key-group-label">group of two black keys</text>
+      <text x="200" y="18" class="key-group-label">group of three black keys</text>
+      <g>
+        <rect class="pkey-white" data-note="C4" x="0" y="30" width="40" height="120"></rect>
+        <rect class="pkey-white" data-note="D4" x="40" y="30" width="40" height="120"></rect>
+        <rect class="pkey-white" data-note="E4" x="80" y="30" width="40" height="120"></rect>
+        <rect class="pkey-white" data-note="F4" x="120" y="30" width="40" height="120"></rect>
+        <rect class="pkey-white" data-note="G4" x="160" y="30" width="40" height="120"></rect>
+        <rect class="pkey-white" data-note="A4" x="200" y="30" width="40" height="120"></rect>
+        <rect class="pkey-white" data-note="B4" x="240" y="30" width="40" height="120"></rect>
+        <rect class="pkey-white" data-note="C5" x="280" y="30" width="40" height="120"></rect>
+        <rect class="pkey-white" data-note="D5" x="320" y="30" width="40" height="120"></rect>
+        <rect class="pkey-black" x="28" y="30" width="24" height="75"></rect>
+        <rect class="pkey-black" x="68" y="30" width="24" height="75"></rect>
+        <rect class="pkey-black" x="148" y="30" width="24" height="75"></rect>
+        <rect class="pkey-black" x="188" y="30" width="24" height="75"></rect>
+        <rect class="pkey-black" x="228" y="30" width="24" height="75"></rect>
+        <rect class="pkey-black" x="308" y="30" width="24" height="75"></rect>
+        <text x="20" y="140" class="key-label">C</text>
+        <text x="60" y="140" class="key-label">D</text>
+        <text x="100" y="140" class="key-label">E</text>
+        <text x="140" y="140" class="key-label">F</text>
+        <text x="180" y="140" class="key-label">G</text>
+        <text x="220" y="140" class="key-label">A</text>
+        <text x="260" y="140" class="key-label">B</text>
+        <text x="300" y="140" class="key-label">C</text>
+        <text x="340" y="140" class="key-label">D</text>
+      </g>
+    </svg>
+    <div class="chord-buttons">
+      <button type="button" class="btn" data-chord="C" data-chord-notes="C4 E4 G4">C chord</button>
+      <button type="button" class="btn" data-chord="F" data-chord-notes="F4 A4 C5">F chord</button>
+      <button type="button" class="btn" data-chord="G" data-chord-notes="G4 B4 D5">G chord</button>
+    </div>
+    <div class="chord-info" data-chord-info>
+      <p>Press a chord to see it on the keyboard.</p>
+    </div>
+    <div class="chord-panel" data-chord-panel="C">
+      <p><strong>C chord: C, E, G.</strong> Three notes, all white keys, all together.</p>
+      <p>It sounds bright and settled, like the first line of a song.</p>
+      <p>Find a group of two black keys. The white key just to the left of those two black keys is C. That is home base. Play C, then the white key two to the right, E, then the next one two to the right, G.</p>
+    </div>
+    <div class="chord-panel" data-chord-panel="F">
+      <p><strong>F chord: F, A, C.</strong> Same shape as C, just starting in a new place. Three white keys, with one key skipped between each one.</p>
+      <p>It sounds warm, like the middle of the story, where the song leans forward a little.</p>
+      <p>The F chord starts on F, the white key just to the left of the group of three black keys.</p>
+    </div>
+    <div class="chord-panel" data-chord-panel="G">
+      <p><strong>G chord: G, B, D.</strong> Same shape again. Three white keys, one skipped between each.</p>
+      <p>It sounds like it wants to go somewhere, like a question, and the answer is C again.</p>
+      <p>G starts on G, the white key between the first two black keys of the group of three black keys, the one you already played in the C chord.</p>
+    </div>
+    <div class="demo-controls">
+      <button type="button" class="btn" data-play-chord>Hear the chord</button>
+      <button type="button" class="btn btn-secondary" data-play-cycle>Play C, F, G, then C</button>
+    </div>
+    <p>Three chords, one shape. Play G, then go home to C, and the song feels finished.</p>
+  </div>
+</section>
+
+<!-- SLOT 4: The yet line -->
+<section>
+  <h2>One word changes it</h2>
+  <p class="yet-line">"Not I can't play piano. I can't play piano yet."</p>
+  <p>Carol Dweck wrote a book called <em>Mindset</em>. In it she says the difference between people who learn and people who stop is one word. Yet. The moment you say yet, your brain stops defending the story that you are not a music person, and starts looking for the next small step. You did not need lessons. You needed a keyboard and permission to press three keys at a time. That is what yet does. It turns a wall into a door.</p>
+</section>
+
+<!-- SLOT 5: The 60-second challenge -->
+<section>
+  <h2>Try it now: 60 seconds</h2>
+  <div class="challenge-box" data-timer data-timer-done="Time is up. If your fingers stumble, good. They still make music.">
+    <p>Sit at any piano, open any keyboard app, or just use a tabletop and tap the keys in the air. Play C, then F, then G, then back to C, over and over. Do not aim for perfect. Aim for done.</p>
+    <p class="timer-display" data-timer-display>1:00</p>
+    <p class="timer-message" data-timer-message></p>
+    <div class="timer-controls">
+      <button type="button" class="btn" data-timer-start>Start the 60-second challenge</button>
+    </div>
+  </div>
+</section>
+
+<!-- SLOT 6: Bible grounding -->
+<section>
+  <h2>Grounded</h2>
+  <p>"David played for King Saul with a harp, and the music gave Saul rest."</p>
+</section>
+
+<!-- SLOT 7: Identity close -->
+<section>
+  <p class="feature-line">"You already can play piano a little. You just did not know it yet."</p>
+  <p>Next lesson: Guitar. Three chords, and two of them you already know.</p>
+</section>
+
+<!-- SLOT 8: Lesson navigation -->
+<nav class="lesson-nav" aria-label="Lesson navigation">
+  <a class="nav-prev" href="yacs03-drums.html">&larr; Previous lesson: Drums</a>
+  <a class="nav-next" href="yacs05-guitar.html">Next lesson: Guitar &rarr;</a>
+</nav>
+
+</main>
+
+<footer class="site-footer">
+  <p>Free. Nothing is sold here, and there is nothing to buy. The lessons come from the You Already Can video series on YouTube: <a href="https://www.youtube.com/@NJShell2">@NJShell2</a>. <a href="index.html">Back to all 30 lessons</a>.</p>
+</footer>
+
+</div>
+<script src="site.js"></script>
+</body>
+</html>
