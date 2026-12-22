@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<!--
+  LESSON 7: Photography - built from lesson-template.html (Episode 1, Drawing).
+  Every fact comes from content/CONTENT_INVENTORY.md. Nothing added,
+  nothing invented. No em dashes in any user-visible text. Nothing is sold.
+  The two photos are the same tree, the same sun, the same field. Only
+  where things sit changes, exactly as the script teaches.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 7: Photography - You Already Can</title>
+<meta name="description" content="You already can take a good photo a little. The rule of thirds. Two lines across, two lines down, and four places where they cross.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+
+<header class="site-header">
+  <p class="crumb"><a href="index.html">&larr; All 30 lessons</a></p>
+  <div class="series-name">You Already Can</div>
+</header>
+
+<main>
+
+<!-- SLOT 1: Lesson head -->
+<header class="lesson-head">
+  <span class="episode-tag">Episode 7</span>
+  <h1>You Already Can Take a Good Photo a Little, You Just Don't Know It Yet</h1>
+  <p class="air-date">Mon Dec 28, 2026, 11:00 AM ET</p>
+  <p class="coming-soon">Video link coming soon</p>
+</header>
+
+<!-- SLOT 2: The building block -->
+<section>
+  <h2>The building block</h2>
+  <p class="block-quote">"The rule of thirds. Two lines across, two lines down, and four places where they cross."</p>
+  <ul class="key-facts">
+    <li>Turn the grid on in the camera settings, one switch. Two vertical lines and two horizontal lines cut the picture into nine equal boxes. Where the lines cross, you get four points, four intersections. Those four spots are strong places to put what matters most.</li>
+    <li>Put nothing important in the middle. Put it on a line, or better, on a crossing.</li>
+    <li>Move the tree onto the right-hand line. Move the sun onto the top-left crossing. Drop the horizon onto the lower line, so the sky gets room to breathe. Nothing in the photo changed except where things sit.</li>
+  </ul>
+</section>
+
+<!-- SLOT 3: The interactive visual -->
+<section>
+  <h2>Same tree, same sun, same field</h2>
+  <p>Flip between the two photos below. Nothing changes except where things sit. The first one is a snapshot. The second one is a photograph.</p>
+
+  <div class="demo" data-photo>
+    <h3>The centered photo, then the thirds photo</h3>
+    <svg viewBox="0 0 300 200" role="img" aria-label="The same tree, sun, and field, first centered and then placed on the rule of thirds grid">
+      <g data-photo-view="centered">
+        <rect x="0" y="0" width="300" height="100" class="photo-sky"></rect>
+        <rect x="0" y="100" width="300" height="100" class="photo-field"></rect>
+        <circle cx="150" cy="42" r="17" class="sun"></circle>
+        <rect x="146" y="96" width="8" height="44" class="photo-trunk"></rect>
+        <circle cx="150" cy="84" r="26" class="photo-leaves"></circle>
+      </g>
+      <g data-photo-view="thirds">
+        <rect x="0" y="0" width="300" height="133" class="photo-sky"></rect>
+        <rect x="0" y="133" width="300" height="67" class="photo-field"></rect>
+        <circle cx="100" cy="67" r="15" class="sun"></circle>
+        <rect x="196" y="100" width="8" height="33" class="photo-trunk"></rect>
+        <circle cx="200" cy="90" r="24" class="photo-leaves"></circle>
+        <line x1="100" y1="0" x2="100" y2="200" class="grid-line"></line>
+        <line x1="200" y1="0" x2="200" y2="200" class="grid-line"></line>
+        <line x1="0" y1="67" x2="300" y2="67" class="grid-line"></line>
+        <line x1="0" y1="133" x2="300" y2="133" class="grid-line"></line>
+        <circle cx="100" cy="67" r="5" class="grid-dot"></circle>
+        <circle cx="200" cy="67" r="5" class="grid-dot"></circle>
+        <circle cx="100" cy="133" r="5" class="grid-dot"></circle>
+        <circle cx="200" cy="133" r="5" class="grid-dot"></circle>
+      </g>
+    </svg>
+    <p class="photo-caption" data-photo-caption></p>
+    <div class="photo-controls">
+      <button type="button" class="btn" data-photo-btn="centered">See the centered photo</button>
+      <button type="button" class="btn" data-photo-btn="thirds">See the thirds photo</button>
+    </div>
+  </div>
+
+  <p>The centered photo has a tree, a sun, a field, all right in the middle. Everything is centered, everything is even, and nothing stands out. Your eye lands in the middle, because everything is sitting there.</p>
+  <p>In the thirds photo, the tree sits on the right-hand line, the sun sits on the top-left crossing, and the horizon sits on the lower line, so the sky gets room to breathe.</p>
+</section>
+
+<!-- SLOT 4: The yet line -->
+<section>
+  <h2>One word changes it</h2>
+  <p class="yet-line">"Not I can't take good photos. I can't take good photos yet."</p>
+  <p>Carol Dweck wrote a book called <em>Mindset</em>. In it she says the difference between people who learn and people who stop is one word. Yet. The moment you say yet, your brain stops defending the story that you are not a photography person, and starts looking for the next small step. You did not need a better camera to take a better photo. You needed a grid your phone already had, and permission to move the tree off the middle. That is what yet does. It turns a wall into a door.</p>
+</section>
+
+<!-- SLOT 5: The 60-second challenge -->
+<section>
+  <h2>Try it now: 60 seconds</h2>
+  <div class="challenge-box" data-timer data-timer-done="Time is up. One photo on a third line is a photograph.">
+    <p>Grab your phone, turn on the grid, and take one photo with the subject on a third line, not in the middle. A tree, a coffee cup, your dog, anything.</p>
+    <p class="timer-display" data-timer-display>1:00</p>
+    <p class="timer-message" data-timer-message></p>
+    <div class="timer-controls">
+      <button type="button" class="btn" data-timer-start>Start the 60-second challenge</button>
+    </div>
+  </div>
+</section>
+
+<!-- SLOT 6: Bible grounding -->
+<section>
+  <h2>Grounded</h2>
+  <p>"God made your eyes to hunt for what stands out, and the crossings are good places to put it."</p>
+</section>
+
+<!-- SLOT 7: Identity close -->
+<section>
+  <p class="feature-line">"You already can take a good photo a little. You just did not know it yet."</p>
+  <p>Next lesson: Writing. One true sentence.</p>
+</section>
+
+<!-- SLOT 8: Lesson navigation -->
+<nav class="lesson-nav" aria-label="Lesson navigation">
+  <a class="nav-prev" href="yacs06-cooking.html">&larr; Previous lesson: Cooking</a>
+  <a class="nav-next" href="yacs08-writing.html">Next lesson: Writing &rarr;</a>
+</nav>
+
+</main>
+
+<footer class="site-footer">
+  <p>Free. Nothing is sold here, and there is nothing to buy. The lessons come from the You Already Can video series on YouTube: <a href="https://www.youtube.com/@NJShell2">@NJShell2</a>. <a href="index.html">Back to all 30 lessons</a>.</p>
+</footer>
+
+</div>
+<script src="site.js"></script>
+</body>
+</html>
