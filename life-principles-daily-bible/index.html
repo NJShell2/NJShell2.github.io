@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Life Principles Daily Bible: Read the Whole Bible in 2027</title>
+<meta name="description" content="One day at a time through the whole Bible in 2027: an Old Testament reading, a Psalm, a Proverb, and a New Testament reading every day, with a daily video from the Life Principles Daily Bible series on YouTube. Free, nothing sold here.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+
+<header class="site-header">
+  <div class="series-name">Life Principles Daily Bible</div>
+  <h1>Read the whole Bible in one year, one day at a time.</h1>
+  <p>Every day in 2027 brings four readings: an Old Testament passage, a Psalm, a Proverb, and a New Testament passage. Read in order, the four tracks cover the whole Bible exactly once by December 31. Each day also has a short video from the Life Principles Daily Bible series on YouTube, walking through that day's Life Principle.</p>
+  <p>The reading plan follows Charles F. Stanley's <em>Life Principles Daily Bible</em> (Thomas Nelson). Scripture references are from the World English Bible (WEB), which is in the public domain.</p>
+</header>
+
+<main>
+<section class="day-picker" aria-label="Choose a day">
+  <label for="date-input">Pick a day in 2027:</label>
+  <input type="date" id="date-input" min="2027-01-01" max="2027-12-31" value="2027-01-01">
+  <button class="btn" id="today-btn" type="button">Today</button>
+  <div class="day-nav">
+    <button class="btn btn-secondary" id="prev-btn" type="button">&larr; Previous day</button>
+    <button class="btn btn-secondary" id="next-btn" type="button">Next day &rarr;</button>
+  </div>
+</section>
+
+<section id="day-panel" aria-live="polite">
+  <h2 id="day-title">Loading today's reading&hellip;</h2>
+  <p id="day-meta" class="meta"></p>
+
+  <div id="video-box" class="video-box">
+    <p class="loading">Loading the video&hellip;</p>
+  </div>
+
+  <div id="principle-box" class="principle-box" hidden>
+    <h3>Today's Life Principle</h3>
+    <p id="principle-text"></p>
+  </div>
+
+  <h3>Today's readings</h3>
+  <ul class="reading-list">
+    <li><span class="reading-label">Old Testament</span><span id="reading-ot" class="reading-ref"></span></li>
+    <li><span class="reading-label">Psalm</span><span id="reading-psalm" class="reading-ref"></span></li>
+    <li><span class="reading-label">Proverb</span><span id="reading-proverb" class="reading-ref"></span></li>
+    <li><span class="reading-label">New Testament</span><span id="reading-nt" class="reading-ref"></span></li>
+  </ul>
+  <p id="verse-count" class="meta"></p>
+</section>
+
+<section>
+  <h2>The 30 Life Principles</h2>
+  <p>Each day's video centers on one of thirty Life Principles from Dr. Stanley's teaching. The full list:</p>
+  <ol id="principles-list" class="principles-list">
+    <li>Loading&hellip;</li>
+  </ol>
+</section>
+
+<section>
+  <h2>How the plan works</h2>
+  <ul>
+    <li><strong>Old Testament:</strong> Genesis through Malachi, in order, about 54 verses a day.</li>
+    <li><strong>Psalm:</strong> Psalms 1 through 150, in order, a few verses a day.</li>
+    <li><strong>Proverb:</strong> Proverbs 1 through 31, in order, a few verses a day.</li>
+    <li><strong>New Testament:</strong> Matthew through Revelation, in order, about 22 verses a day.</li>
+    <li>All four tracks together cover all 31,098 verses of the Bible exactly once in 365 days. Day 365 ends at Malachi 4:6, Psalm 150:6, Proverbs 31:31, and Revelation 22:21.</li>
+  </ul>
+</section>
+</main>
+
+<footer class="site-footer">
+  <p>Free. Nothing is sold here, and there is nothing to buy. The videos come from the Life Principles Daily Bible series on YouTube: <a href="https://www.youtube.com/@NJShell2">@NJShell2</a>.</p>
+</footer>
+
+</div>
+<noscript><p class="noscript-note">This page needs JavaScript to show a day's readings. The full 2027 schedule is in <a href="readings.json">readings.json</a>.</p></noscript>
+<script src="site.js"></script>
+</body>
+</html>
