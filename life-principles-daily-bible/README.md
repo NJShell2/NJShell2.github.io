@@ -23,8 +23,8 @@ the day's video when it has published.
   `~/workspace/goals/life-principles-daily-bible-video-series/schedule/schedule-2027.json`.
   Each day: date, weekday, ot, psalm, proverb, nt, total_verses, and
   life_principle (only Jan 1 has one assigned; the rest are null, and
-  the page shows nothing for the principle on those days rather than
-  inventing one). Also carries the 30 Life Principle names.
+  the page shows a generic line pointing to the full list of thirty
+  on those days rather than inventing an assignment). Also carries the 30 Life Principle names.
 - `videos.json` — date-to-YouTube-video-ID manifest. Starts empty and
   grows as episodes publish.
 
