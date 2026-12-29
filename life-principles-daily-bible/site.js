@@ -114,7 +114,8 @@
       principleText.appendChild(name);
       principleBox.hidden = false;
     } else {
-      principleBox.hidden = true;
+      principleText.textContent = "Today's video explores one of the thirty Life Principles. See the full list below.";
+      principleBox.hidden = false;
     }
 
     var videoId = videosByDate[dateStr];
